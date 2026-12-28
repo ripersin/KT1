@@ -6,7 +6,7 @@
 <title>KT1 접수 링크</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-:root{--bg:#edf2f0;--sheet:#fff;--ink:#12302a;--muted:#576d67;--line:#d5dfdb;--inst:#0b6351;--inst-d:#084b3d;--cash:#ffd24a;--cash-d:#f5bf1d}
+:root{--bg:#f2eff8;--sheet:#fff;--ink:#2b1b4d;--muted:#6a5f80;--line:#e0d9ec;--inst:#6a3fc0;--inst-d:#54309c}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:128px}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;-webkit-font-smoothing:antialiased;word-break:keep-all}
@@ -40,16 +40,13 @@ h3{margin:0;padding:16px 12px 0 0;font-size:16px;font-weight:750;letter-spacing:
 .code{display:block;font-size:12.5px;color:var(--muted);overflow-wrap:anywhere;margin-top:1px}
 .keys{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .key{display:flex;height:42px;border-radius:8px;overflow:hidden;background:#dfe9e5}
-.key.one{grid-column:1/-1}
+.key.one{grid-column:1/-1;background:var(--inst);color:#fff}
 .key a{flex:1;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:750;text-decoration:none;color:inherit}
-.key button{flex:none;width:72px;padding:0;white-space:nowrap;border:0;border-left:1px solid rgba(18,48,42,.18);background:none;font-size:13px;font-weight:650;cursor:pointer}
+.key button{flex:none;width:72px;padding:0;white-space:nowrap;border:0;border-left:1px solid rgba(255,255,255,.28);background:none;font-size:13px;font-weight:650;cursor:pointer}
 .key a:hover,.key button:hover{background:#cfddd8}
-.key a:focus-visible,.key button:focus-visible{outline-offset:-4px}
-.key.inst{background:var(--inst);color:#fff}
-.key.inst button{border-color:rgba(255,255,255,.28)}
-.key.inst a:hover,.key.inst button:hover{background:var(--inst-d)}
-.key.cash{background:var(--cash)}
-.key.cash a:hover,.key.cash button:hover{background:var(--cash-d)}
+.key a:focus-visible,.key button:focus-visible{outline-color:#fff;outline-offset:-4px}
+.key.one button{border-color:rgba(255,255,255,.28)}
+.key.one a:hover,.key.one button:hover{background:var(--inst-d)}
 .none{margin:44px 0;color:var(--muted)}
 .end{height:72px}
 #toast{position:fixed;left:50%;bottom:24px;max-width:calc(100% - 32px);transform:translate(-50%,16px);background:var(--ink);color:#fff;border-radius:8px;padding:12px 18px;font-size:14px;font-weight:650;opacity:0;pointer-events:none;transition:.18s}
